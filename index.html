@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shree Krishna Janmashtami Invitation</title>
+
+  <!-- Social preview -->
+  <meta property="og:title" content="Shree Krishna Janmashtami Invitation" />
+  <meta property="og:description" content="You are warmly invited to celebrate Janmashtami — August 16, 2025 at Khutaha, Babhnauli Bazar, Vijayipur, Gopalganj, Bihar" />
+  <meta property="og:image" content="your-image.jpg" />
+
+  <style>
+    body {
+      margin:0; font-family:'Poppins', sans-serif;
+      background:linear-gradient(180deg,#061d3b 0%,#0b2e4e 50%,#123b5f 100%);
+      color:#fff;
+      overflow-x:hidden;
+    }
+
+    /* Balloons */
+    .balloon {
+      position:absolute;
+      bottom:-150px;
+      width:50px; height:70px;
+      border-radius:50%;
+      animation: rise 12s infinite ease-in;
+      opacity:0.85;
+    }
+    @keyframes rise {
+      0% {transform:translateY(0) rotate(0deg);}
+      100% {transform:translateY(-120vh) rotate(360deg);}
+    }
+
+    /* Welcome section */
+    .welcome {
+      text-align:center;
+      padding:60px 20px 20px;
+      animation: fadeInZoom 1.5s ease forwards;
+    }
+    @keyframes fadeInZoom {
+      from {opacity:0; transform:scale(0.9);}
+      to {opacity:1; transform:scale(1);}
+    }
+    .welcome h1 {
+      font-size:2.5rem;
+      color:#ffdf6b;
+      margin-bottom:10px;
+      text-shadow:0 0 15px rgba(255,255,150,0.8);
+    }
+    .welcome p {
+      font-size:1.2rem;
+      color:#d0eaff;
+      max-width:650px;
+      margin:auto;
+      line-height:1.6;
+    }
+
+    /* Card */
+    .card {
+      background:rgba(255,255,255,0.08);
+      margin:30px auto;
+      padding:25px;
+      border-radius:15px;
+      max-width:600px;
+      backdrop-filter:blur(6px);
+      box-shadow:0 0 25px rgba(0,0,0,0.3);
+      text-align:center;
+    }
+    .card p {
+      font-size:1.1rem;
+      margin:10px 0;
+    }
+
+    .map-btn {
+      display:inline-block;
+      background:#ffdf6b;
+      color:#062b4d;
+      padding:12px 22px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:bold;
+      margin-top:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .map-btn:hover {
+      transform:scale(1.05);
+      box-shadow:0 6px 15px rgba(0,0,0,0.4);
+    }
+
+    footer {
+      text-align:center;
+      padding:25px;
+      font-size:0.95rem;
+      color:#aee0ff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Balloons container -->
+  <div id="balloons"></div>
+
+  <!-- Welcome Section -->
+  <section class="welcome">
+    <h1>🌸 Welcome to the Celebration  Shree Krishna Janmashtami 🌸</h1>
+    <p>
+      You and your family are warmly invited to join us in celebrating the auspicious occasion of 
+      <strong>Shree Krishna Janmashtami</strong>.  
+      Let us come together and celebrate the birth of Lord Krishna with joy, devotion, and harmony.
+    </p>
+  </section>
+
+  <!-- Invitation Card -->
+  <div class="card">
+    <p><strong>Date:</strong> Saturday, August 16, 2025</p>
+    <p><strong>Location:</strong> Khutaha, Babhnauli Bazar, Vijayipur, Gopalganj, Bihar – 851508</p>
+    <a class="map-btn" href="https://maps.app.goo.gl/rANZJxuJFq28FiEx5" target="_blank">📍 View Location</a>
+  </div>
+
+  <footer>
+    Shree Krishna Janmashtami 2025 — We look forward to celebrating with you 💛
+  </footer>
+
+  <script>
+    // Generate random balloons
+    const colors = ['#ff6b6b','#ffd93d','#6bcdfd','#a29bfe','#55efc4','#ff8ed4','#ff914d','#9b59b6'];
+    for(let i=0;i<18;i++){
+      const b = document.createElement('div');
+      b.className='balloon';
+      b.style.background=colors[Math.floor(Math.random()*colors.length)];
+      b.style.left = Math.random()*100 + 'vw';
+      b.style.animationDuration = (8+Math.random()*6) + 's';
+      b.style.animationDelay = Math.random()*5 + 's';
+      document.getElementById('balloons').appendChild(b);
+    }
+  </script>
+
+</body>
+</html>
